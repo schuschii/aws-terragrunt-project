@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl
+
+# Terragrunt
+.terragrunt-cache/
+
+# Secrets and local configuration
+.env
+*.tfvars
+*.tfvars.json
