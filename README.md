@@ -19,6 +19,8 @@ The project provisions the following AWS resources:
 
 Terraform state is stored remotely in an S3 bucket with versioning and encryption enabled. S3 native state locking is used to prevent concurrent state modifications.
 
+![AWS Infrastructure Architecture](images/architecture.png)
+
 ## Technologies
 
 - AWS
